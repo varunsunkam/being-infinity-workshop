@@ -17,4 +17,15 @@ h1{
 .card img{
     width:100%;
 }
-
+.card button
+{
+    padding: 10px;
+    width: 50%;
+    margin-bottom: 10px;
+}
+.card button:hover
+{
+    background-color: gold;
+    color: white;
+    cursor: pointer;
+}
