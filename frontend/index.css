@@ -1,6 +1,18 @@
-h1{
-    /*property:value */
-    color:red;
+.navbar{
+    background-color: orange;
+    border: 1px solid black;
+    padding: 15px;
+    text-align:center;
+}
+.navbar a{
+    text-decoration:none;
+    color:black;
+    padding: 15px;
+    margin: 5px;
+}
+.navbar a:hover{
+    color:white;
+    background-color: brown;
 }
 
 .card{
@@ -29,3 +41,4 @@ h1{
     color: white;
     cursor: pointer;
 }
+
