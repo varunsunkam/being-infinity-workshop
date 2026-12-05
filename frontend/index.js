@@ -43,3 +43,26 @@ function randomUser(){
             console.log(err);
         })
 }
+
+function myrandomuser(){
+    fetch("http://localhost:3000/api/users/randomuser")
+        .then(function (res)
+        {
+            return res.json();
+        })
+        .then(function(data)
+        {
+            var userImage = document.getElementById("userImage");
+            var userName = document.getElementById("userName");
+            var userGender = document.getElementById("userGender");
+
+            userImage.src = data.results[0].picture.large;
+            userName.innerHTML = data.results[0].name;
+            userGender.innerHTML = data.results[0].gender;
+        })
+        .catch(function(err)
+        {
+            console.log(err);
+        })
+}
+
